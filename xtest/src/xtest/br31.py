@@ -7,6 +7,10 @@ x = 1
 while True:
     y = 0
     y = int(input("몇번 진행하시겠습니까? "))
+    if y >= 4:
+         y = 0
+         print("1~3사이의 숫자를 입력해 주세요.")
+         continue
    
     for t in range(y):
         if x == 32:
